@@ -489,3 +489,6 @@ a { color: var(--primary-d); }
 .vmini td { padding: 2px 8px; }
 .qz .ansrow { margin-top: 8px; }
 [lang="sl"], .ua { font-family: var(--serif); }
+
+.nolisten { margin-top: 12px; }
+.sessbar .nolchip { flex: none; font-size: .8rem; padding: 4px 10px; white-space: nowrap; }
